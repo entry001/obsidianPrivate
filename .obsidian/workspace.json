@@ -61,7 +61,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "埃森哲/汽车管理/笔记.md",
+                "file": "crowbio/运维/相关环境.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -76,7 +76,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "笔记"
+              "title": "相关环境"
             }
           }
         ],
@@ -271,8 +271,11 @@
   },
   "active": "e84581ff9f69e6de",
   "lastOpenFiles": [
-    "埃森哲/汽车管理/待办.md",
+    "crowbio/运维/存储桶说明.md",
+    "crowbio/开发/CHAT_API.md",
+    "crowbio/开发/前后端对接api.md",
     "埃森哲/汽车管理/笔记.md",
+    "埃森哲/汽车管理/待办.md",
     "埃森哲/汽车管理/汽车零售渠道智能体开发大纲_v0.md",
     "crowbio/运维/aws相关操作.md",
     "crowbio/运维/ECS部署配置.md",
@@ -281,13 +284,10 @@
     "crowbio/运维/后端/README.md",
     "crowbio/项目管理/会议代办.md",
     "crowbio/项目管理/项目例会.md",
-    "crowbio/开发/CHAT_API.md",
     "crowbio/开发/BACKEND_API.md",
-    "crowbio/开发/前后端对接api.md",
     "crowbio/运维/运维部署指导.md",
     "crowbio/运维/运维部署架构图.drawio",
     "crowbio/运维/相关环境.md",
-    "crowbio/运维/存储桶说明.md",
     "crowbio/运维/agent中台.md",
     "运营/小红书文案.md",
     "埃森哲/汽车管理",
